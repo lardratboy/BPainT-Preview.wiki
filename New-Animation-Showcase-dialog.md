@@ -1,5 +1,7 @@
 When you first start BPainT or choose New from the File menu.
 
+![New Animation Showcase dialog](https://github.com/lardratboy/BPainT-Preview/blob/master/img/NewAnimationShowcaseDialog.png)
+
 General Info Section
 
 * Name - not exposed after creation? (need to look into that)
